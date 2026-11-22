@@ -1,0 +1,12 @@
+.load-older { display:block; margin:0 auto 14px; border:1px solid #e7ebf2; border-radius:20px; padding:7px 12px; background:#fff; color:#65758c; cursor:pointer; font:10px 'DM Sans',sans-serif; }
+.load-older:hover:not(:disabled) { border-color:#cdd7ff; color:#4c6bd2; }.load-older:disabled { cursor:wait; opacity:.6; }
+.messenger-settings { position:relative; }
+.settings-popover { position:absolute; z-index:10; top:calc(100% + 15px); right:-45px; width:260px; padding:17px; border:1px solid #e6eaf0; border-radius:13px; background:#fff; box-shadow:0 14px 42px #172c471f; color:#15233a; }
+.settings-popover .eyebrow { margin-bottom:7px; }
+.settings-popover h2 { margin:0; font:700 15px 'Manrope',sans-serif; }
+.settings-description,.settings-status { margin:6px 0 12px; color:#7e8ba0; font-size:10px; line-height:1.5; }
+.theme-options { display:grid; grid-template-columns:1fr 1fr; gap:6px; padding:4px; border:1px solid #e8ecf2; border-radius:9px; background:#f5f7fb; }
+.theme-options button { border:0; border-radius:6px; padding:8px; background:transparent; color:#67758b; cursor:pointer; font:600 11px 'DM Sans',sans-serif; }
+.theme-options button[aria-pressed="true"] { background:#fff; color:#4563cb; box-shadow:0 1px 4px #15233a14; }
+.theme-options button:disabled { cursor:wait; opacity:.65; }
+.settings-status { margin:11px 0 0; }

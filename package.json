@@ -1,0 +1,38 @@
+{
+  "name": "messenger-app",
+  "version": "1.0.0",
+  "description": "**Start docker container for MongoDB**",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "test:e2e": "node --test tests/full-app.test.js",
+    "local": "node --watch-preserve-output --env-file=src/.env.local src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.24.5",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true
+  },
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UD-CPS490-26F/cps490-26f-goliasa1.git"
+  },
+  "bugs": {
+    "url": "https://github.com/UD-CPS490-26F/cps490-26f-goliasa1/issues"
+  },
+  "homepage": "https://github.com/UD-CPS490-26F/cps490-26f-goliasa1#readme"
+}

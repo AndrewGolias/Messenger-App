@@ -1,0 +1,78 @@
+.messenger-shell[data-theme="light"] { color-scheme:light; }
+html[data-messenger-theme="dark"],
+html[data-messenger-theme="dark"] body,
+html[data-messenger-theme="dark"] #messenger-root { 
+	min-height:100%;
+	background:#101826;
+}
+html[data-messenger-theme="dark"] body { color-scheme:dark; }
+
+.messenger-shell[data-theme="dark"] {
+	--ink:#e6edf7;
+	--muted:#a4b1c4;
+	--line:#2c394d;
+	--blue:#91a9ff;
+	--pale:#111a28;
+	min-height:100vh;
+	background:#101826;
+	color:var(--ink);
+}
+.messenger-shell[data-theme="dark"] .messenger-topbar,
+.messenger-shell[data-theme="dark"] .messenger-workspace,
+.messenger-shell[data-theme="dark"] .conversation-panel,
+.messenger-shell[data-theme="dark"] .conversation-sidebar { background:#172234; }
+.messenger-shell[data-theme="dark"] .messenger-topbar,
+.messenger-shell[data-theme="dark"] .conversation-sidebar,
+.messenger-shell[data-theme="dark"] .conversation-header { border-color:var(--line); }
+.messenger-shell[data-theme="dark"] .messenger-account,
+.messenger-shell[data-theme="dark"] .quiet-button,
+.messenger-shell[data-theme="dark"] .conversation-heading h2,
+.messenger-shell[data-theme="dark"] .sidebar-heading h1,
+.messenger-shell[data-theme="dark"] .messenger-brand strong,
+.messenger-shell[data-theme="dark"] .conversation-copy strong,
+.messenger-shell[data-theme="dark"] .message-meta strong,
+.messenger-shell[data-theme="dark"] .no-conversation h2 { color:#e6edf7; }
+.messenger-shell[data-theme="dark"] .messenger-brand small,
+.messenger-shell[data-theme="dark"] .conversation-heading span,
+.messenger-shell[data-theme="dark"] .conversation-copy small,
+.messenger-shell[data-theme="dark"] .message-meta time,
+.messenger-shell[data-theme="dark"] .message-receipt,
+.messenger-shell[data-theme="dark"] .history-intro small,
+.messenger-shell[data-theme="dark"] .history-state,
+.messenger-shell[data-theme="dark"] .no-conversation p,
+.messenger-shell[data-theme="dark"] .list-label,
+.messenger-shell[data-theme="dark"] .eyebrow { color:#9baac0; }
+.messenger-shell[data-theme="dark"] .create-form,
+.messenger-shell[data-theme="dark"] .composer { border-color:#344258; background:#19263a; box-shadow:0 4px 16px #00000012; }
+.messenger-shell[data-theme="dark"] .create-form label,
+.messenger-shell[data-theme="dark"] .history-intro p { color:#c2cede; }
+.messenger-shell[data-theme="dark"] .create-form input,
+.messenger-shell[data-theme="dark"] .composer textarea { border-color:#344258; background:#121d2c; color:#e6edf7; }
+.messenger-shell[data-theme="dark"] .create-form input::placeholder,
+.messenger-shell[data-theme="dark"] .composer textarea::placeholder { color:#7e8da4; }
+.messenger-shell[data-theme="dark"] .create-form input:focus,
+.messenger-shell[data-theme="dark"] .composer textarea:focus { border-color:#7189df; box-shadow:0 0 0 3px #344467; }
+.messenger-shell[data-theme="dark"] .conversation-item:hover { background:#202d41; }
+.messenger-shell[data-theme="dark"] .conversation-item.is-selected { background:#263655; }
+.messenger-shell[data-theme="dark"] .avatar { background:#293b59; color:#b7c6ff; }
+.messenger-shell[data-theme="dark"] .group-avatar { background:#3b304f; color:#d4b8ff; }
+.messenger-shell[data-theme="dark"] .message-bubble { background:#263348; color:#d8e1ef; }
+.messenger-shell[data-theme="dark"] .own-message .message-bubble { background:#526fda; color:#fff; }
+.messenger-shell[data-theme="dark"] .message-bubble.failed { background:#482d36; color:#ffc1c1; }
+.messenger-shell[data-theme="dark"] .messenger-error { border-color:#69404b; background:#382832; color:#ffc1c1; }
+.messenger-shell[data-theme="dark"] .secondary-button,
+.messenger-shell[data-theme="dark"] .icon-button { background:#2a3957; color:#b4c3ff; }
+.messenger-shell[data-theme="dark"] .composer-tools { color:#a4b1c4; }
+.messenger-shell[data-theme="dark"] .history-intro>span,
+.messenger-shell[data-theme="dark"] .welcome-icon { background:#283756; color:#b4c3ff; }
+.messenger-shell[data-theme="dark"] .load-older { border-color:#3a4961; background:#1c2a3e; color:#c2cede; }
+.messenger-shell[data-theme="dark"] .load-older:hover:not(:disabled) { border-color:#7288d2; color:#c7d2ff; }
+.messenger-shell[data-theme="dark"] .connection-pill { color:#a3b0c4; }
+.messenger-shell[data-theme="dark"] .connection-pill.live i { background:#45b995; box-shadow:0 0 0 3px #1d3d3c; }
+.messenger-shell[data-theme="dark"] .settings-popover { border-color:#36445a; background:#1b293d; color:#e6edf7; box-shadow:0 14px 42px #00000055; }
+.messenger-shell[data-theme="dark"] .settings-popover h2 { color:#e6edf7; }
+.messenger-shell[data-theme="dark"] .settings-description,
+.messenger-shell[data-theme="dark"] .settings-status { color:#a4b1c4; }
+.messenger-shell[data-theme="dark"] .theme-options { border-color:#3a4961; background:#121d2c; }
+.messenger-shell[data-theme="dark"] .theme-options button { color:#aab8cc; }
+.messenger-shell[data-theme="dark"] .theme-options button[aria-pressed="true"] { background:#354666; color:#e2e9ff; box-shadow:none; }
