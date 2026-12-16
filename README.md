@@ -36,7 +36,7 @@ Use Node 24 LTS for the documented setup. The earlier project verification on Wi
 From a terminal, clone the repository and enter its root directory. Replace the URL with the repository URL provided by your course if it differs:
 
 ```bash
-git clone https://github.com/UD-CPS490-26F/cps490-26f-goliasa1.git
+git clone https://github.com/AndrewGolias/Messenger-App.git
 cd cps490-26f-goliasa1
 ```
 
