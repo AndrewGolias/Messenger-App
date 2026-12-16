@@ -37,7 +37,7 @@ From a terminal, clone the repository and enter its root directory. Replace the 
 
 ```bash
 git clone https://github.com/AndrewGolias/Messenger-App.git
-cd cps490-26f-goliasa1
+cd Messenger-App
 ```
 
 Install backend and client dependencies from their respective lockfiles:
